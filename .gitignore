@@ -1,0 +1,178 @@
+# MOPD runtime outputs and large local assets.
+# These normally live in the parent workspace directory, outside this Git repository. Ignore
+# repo-local copies too; root anchoring keeps verl/models and package data visible.
+/results_eval/
+/train_details/
+/results/
+/cache/
+/.ray/
+/models/
+/data/
+/conda-envs/
+/conda-envs-pack/
+/setup_report.json
+/setup_report.json.tmp
+/environment_report.json
+/environment_report.json.tmp
+
+# Checkpoints and generated archives (small checked-in fixtures are exempt below).
+**/*.pt
+**/checkpoints
+**/wget-log
+**/_build/
+**/*.ckpt
+**/outputs
+**/*.tar.gz
+**/playground
+**/wandb
+*.safetensors
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+dataset/*
+tensorflow/my_graph/*
+.idea/
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+# env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+tmp/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# IPython Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# celery beat schedule file
+celerybeat-schedule
+
+# dotenv
+.env
+.env.*
+!.env.example
+!.env.template
+
+# virtualenv
+venv/
+.venv/
+ENV/
+
+# Spyder project settings
+.spyderproject
+
+# Rope project settings
+.ropeproject
+
+# vscode
+.vscode
+.claude/settings.local.json
+
+# Mac
+.DS_Store
+
+# vim
+*.swp
+
+# data
+*.parquet
+
+
+# local logs
+logs
+log
+
+# nohup
+*.out
+outputs
+
+# Native test crashes and local profiling output.
+/core
+/core.[0-9]*
+*.prof
+
+# appworld
+.tmp
+*.ports
+
+# Small upstream test fixtures are source assets, not training outputs.
+!/tests/e2e/arithmetic_sequence/data/*.parquet
+!/tests/e2e/arithmetic_sequence/model/model.safetensors
+
+# Do not ignore *.lock, *.json or *.jsonl globally: dependency locks, asset source
+# checksums, bootstrap inventories and bundled grader data must be versioned.
+
+# Bootstrap process state and regenerated reports.
+/bootstrap/bootstrap.lock
+/bootstrap/bootstrap.pid
+/bootstrap/bootstrap.logpath
+/bootstrap/status.json
+/bootstrap/tool_session.json
+/bootstrap/data_report.json
+/bootstrap/webshop_report.json
+/bootstrap/archive_verification.json
+/bootstrap/*.json.tmp
+

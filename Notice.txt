@@ -1,0 +1,10 @@
+This project includes code or evaluation protocols derived from or referencing the verl, verl-agent, SDAR, and Self-Distillation-AgentRL projects under the Apache License, Version 2.0.
+
+Copyright 2023-2024 Bytedance Ltd. and/or its affiliates
+
+Additional modifications and contributions:
+
+Copyright 2025 Nanyang Technological University (NTU), Singapore and the verl-agent (GiGPO) team.
+Copyright 2025 ZJU-REAL (SDAR contributors).
+Copyright 2025-2026 AIM-UofA (Self-Distillation-AgentRL contributors).
+Copyright 2026 MOPD-Bench contributors.
